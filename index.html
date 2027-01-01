@@ -23,6 +23,9 @@
 <button id="aj" aria-label="Noter un livre">+</button><nav id="nav"></nav></div>
 <dialog id="dl"><div id="fiche"></div></dialog>
 <dialog id="dn"><form id="nf" method="dialog"><h2>Noter un livre</h2><p class="g">Pour t'en souvenir en magasin, même sans réseau. Ajoute-le ensuite sur Goodreads : cette note s'effacera toute seule.</p>
-<label>Titre<input id="n-t" required></label><label>Auteur<input id="n-a"></label><label>C'est<select id="n-st"><option value="pal">un achat, pour ma PAL</option><option value="envie">une envie</option></select></label>
+<label class="b p" id="n-ph">Photo du code-barres<input id="n-f" type="file" accept="image/*"></label>
+<p id="n-m" class="g" role="status">Vise le code-barres au dos du livre, bien net. Une photo déjà prise marche aussi.</p>
+<label>ISBN<input id="n-i" inputmode="numeric" autocomplete="off" placeholder="978…"></label><button class="b" id="n-c" type="button" hidden>Copier l'ISBN</button>
+<label>Titre (facultatif avec un ISBN)<input id="n-t"></label><label>Auteur<input id="n-a"></label><label>C'est<select id="n-st"><option value="pal">un achat, pour ma PAL</option><option value="envie">une envie</option></select></label>
 <p id="n-e" class="r" role="alert"></p><div class="g2"><button class="b p" id="n-ok" type="button">Garder</button><button class="b" value="x" formnovalidate>Fermer</button></div></form></dialog>
 <script src="app.js"></script></body></html>
