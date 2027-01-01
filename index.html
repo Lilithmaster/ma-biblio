@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Ma bibliothèque</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#1a2547">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Ma biblio">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icone-180.png"><link rel="icon" href="icone-192.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="porte" hidden><form id="pf"><img src="icone-192.png" alt="" width="96" height="96"><h1>Ma bibliothèque</h1>
+<p>Entre ton code une seule fois, avec du réseau. Ensuite, l'appli s'ouvre partout, même sans réseau.</p>
+<label for="code">Ton code</label><input id="code" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX">
+<button class="b p" id="entrer">Ouvrir ma bibliothèque</button><p id="perr" role="alert"></p><p id="install" hidden>Avant d'entrer le code : touche <b>Partager</b>, puis <b>Sur l'écran d'accueil</b>, et ouvre l'appli depuis sa nouvelle icône.</p></form></div>
+<div id="app" hidden>
+<header><div class="w"><h1>Ma bibliothèque</h1><button id="sync" aria-live="polite"></button>
+<div id="cher"><input id="q" type="search" enterkeyhint="search" placeholder="Est-ce que je l'ai ?" autocomplete="off" autocorrect="off" aria-label="Chercher un titre, un auteur ou une saga"><button id="eff" aria-label="Effacer la recherche" hidden>×</button></div></div></header>
+<main>
+<section id="vue"><div id="ec" class="w"></div><div id="et" aria-label="Étagère de ma pile à lire"></div>
+<div class="w"><div id="res" aria-live="polite"></div><div id="outils"><select id="tri" aria-label="Trier"><option value="t">Par titre</option><option value="a">Par auteur</option><option value="s">Par saga</option><option value="aj">Ajout récent</option><option value="d">Lecture récente</option><option value="r">Meilleure note</option><option value="p">Nombre de pages</option></select><select id="fa" aria-label="Auteur"></select><select id="fe" aria-label="Maison d'édition"></select><select id="ff" aria-label="Format"></select></div>
+<div id="nb"></div><div id="liste" class="gr"></div><button class="b" id="plus">Voir la suite</button></div></section>
+<section id="sorties" hidden><div class="w"><h2>Les sorties que j'attends</h2><div id="sl" class="gr"></div></div></section>
+<section id="autre" hidden><div class="w" id="au"></div></section>
+</main>
+<button id="aj" aria-label="Noter un livre">+</button><nav id="nav"></nav></div>
+<dialog id="dl"><div id="fiche"></div></dialog>
+<dialog id="dn"><form id="nf" method="dialog"><h2>Noter un livre</h2><p class="g">Pour t'en souvenir en magasin, même sans réseau. Ajoute-le ensuite sur Goodreads : cette note s'effacera toute seule.</p>
+<label>Titre<input id="n-t" required></label><label>Auteur<input id="n-a"></label><label>C'est<select id="n-st"><option value="pal">un achat, pour ma PAL</option><option value="envie">une envie</option></select></label>
+<p id="n-e" class="r" role="alert"></p><div class="g2"><button class="b p" id="n-ok" type="button">Garder</button><button class="b" value="x" formnovalidate>Fermer</button></div></form></dialog>
+<script src="app.js"></script></body></html>
