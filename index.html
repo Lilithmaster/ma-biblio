@@ -14,15 +14,16 @@
 <header><div class="w"><h1>Ma bibliothèque</h1><button id="sync" aria-live="polite"></button>
 <div id="cher"><input id="q" type="search" enterkeyhint="search" placeholder="Est-ce que je l'ai ?" autocomplete="off" autocorrect="off" aria-label="Chercher un titre, un auteur ou une saga"><button id="eff" aria-label="Effacer la recherche" hidden>×</button></div></div></header>
 <main>
-<section id="vue"><div id="ec" class="w"></div><div id="et" aria-label="Étagère de ma pile à lire"></div>
+<section id="vue"><div class="w"><button class="b" id="rap" data-tab="reporter" hidden></button></div><div id="ec" class="w"></div><div id="et" aria-label="Étagère de ma pile à lire"></div>
 <div class="w"><div id="res" aria-live="polite"></div><div id="outils"><select id="tri" aria-label="Trier"><option value="t">Par titre</option><option value="a">Par auteur</option><option value="s">Par saga</option><option value="aj">Ajout récent</option><option value="d">Lecture récente</option><option value="r">Meilleure note</option><option value="p">Nombre de pages</option></select><select id="fa" aria-label="Auteur"></select><select id="fe" aria-label="Maison d'édition"></select><select id="ff" aria-label="Format"></select></div>
 <div id="nb"></div><div id="liste" class="gr"></div><button class="b" id="plus">Voir la suite</button></div></section>
 <section id="sorties" hidden><div class="w"><h2>Les sorties que j'attends</h2><div id="sl" class="gr"></div></div></section>
+<section id="reporter" hidden><div class="w"><h2>À reporter sur Goodreads</h2><div id="rl"></div></div></section>
 <section id="autre" hidden><div class="w" id="au"></div></section>
 </main>
 <button id="aj" aria-label="Noter un livre">+</button><nav id="nav"></nav></div>
 <dialog id="dl"><div id="fiche"></div></dialog>
-<dialog id="dn"><form id="nf" method="dialog"><h2>Noter un livre</h2><p class="g">Pour t'en souvenir en magasin, même sans réseau. Ajoute-le ensuite sur Goodreads : cette note s'effacera toute seule.</p>
+<dialog id="dn"><form id="nf" method="dialog"><h2>Noter un livre</h2><p class="g">Pour t'en souvenir en magasin, même sans réseau. Il ira dans ta liste « À reporter sur Goodreads ».</p>
 <label class="b p" id="n-ph">Photo du code-barres<input id="n-f" type="file" accept="image/*"></label>
 <p id="n-m" class="g" role="status">Vise le code-barres au dos du livre, bien net. Une photo déjà prise marche aussi.</p>
 <label>ISBN<input id="n-i" inputmode="numeric" autocomplete="off" placeholder="978…"></label><button class="b" id="n-c" type="button" hidden>Copier l'ISBN</button>
